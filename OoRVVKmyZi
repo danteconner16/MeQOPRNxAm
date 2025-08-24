@@ -1,0 +1,11 @@
+import random
+
+def generate_random_numbers(n):
+    numbers = []
+    for _ in range(n):
+        number = random.randint(1, 100)
+        numbers.append(number)
+    return numbers
+
+random_numbers = generate_random_numbers(10)
+print(random_numbers)
